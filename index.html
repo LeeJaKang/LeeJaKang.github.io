@@ -1151,7 +1151,7 @@
         </div>
         <div class="oss-org">KLayout/klayout · 2026</div>
         <ul class="oss-sublist">
-          <li>Fixed an LVS bug in which split_gates missed a transistor chain, so a correct layout did not match its schematic.<a class="pub-link" href="https://github.com/KLayout/klayout/pull/2589" target="_blank">[PR #2589]</a><span class="oss-submeta">klayout · under review</span></li>
+          <li>Fixed an LVS bug that missed some transistor chains.<a class="pub-link" href="https://github.com/KLayout/klayout/pull/2589" target="_blank">[PR #2589]</a><span class="oss-submeta">klayout · under review</span></li>
         </ul>
       </div>
       <div class="oss-item" data-year="2026">
@@ -1160,9 +1160,9 @@
         </div>
         <div class="oss-org">ABKGroup, 2026</div>
         <ul class="oss-sublist">
-          <li>Corrected timing and slew characterization thresholds and regenerated the Liberty libraries.<a class="pub-link" href="https://github.com/ABKGroup/PROBE3.0/pull/13" target="_blank">[PR #13]</a><span class="oss-submeta">merged</span></li>
-          <li>Fixed malformed routing constraints in the standard-cell generator.<a class="pub-link" href="https://github.com/ABKGroup/PROBE3.0/pull/14" target="_blank">[PR #14]</a><span class="oss-submeta">merged</span></li>
-          <li>Fixed standard-cell and technology-file generation errors and added validation of SMT solver results.<a class="pub-link" href="https://github.com/ABKGroup/PROBE3.0/pull/16" target="_blank">[PR #16]</a><span class="oss-submeta">merged</span></li>
+          <li>Corrected Liberty characterization thresholds.<a class="pub-link" href="https://github.com/ABKGroup/PROBE3.0/pull/13" target="_blank">[PR #13]</a><span class="oss-submeta">merged</span></li>
+          <li>Fixed routing constraints in the cell generator.<a class="pub-link" href="https://github.com/ABKGroup/PROBE3.0/pull/14" target="_blank">[PR #14]</a><span class="oss-submeta">merged</span></li>
+          <li>Fixed cell and technology-file generation errors.<a class="pub-link" href="https://github.com/ABKGroup/PROBE3.0/pull/16" target="_blank">[PR #16]</a><span class="oss-submeta">merged</span></li>
         </ul>
       </div>
       <div class="oss-item" data-year="2026">
@@ -1170,7 +1170,7 @@
           <span class="oss-name"><svg class="oss-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>Layout-Schematic-Visualizer<a class="pub-link" href="https://github.com/LeeJaKang/Layout-Schematic-Visualizer" target="_blank">[github]</a></span>
         </div>
         <div class="oss-org">Personal project · 2026</div>
-        <div class="oss-desc">Desktop viewer that cross-highlights cells and nets across a gate-level netlist, LEF/DEF block layout, and standard-cell schematic and GDS layout.</div>
+        <div class="oss-desc">Desktop viewer that links netlist, layout, and schematic views.</div>
       </div>
       <div class="oss-item" data-year="2026">
         <div class="oss-row">
@@ -1178,7 +1178,10 @@
           <span class="oss-badges"><span class="oss-badge"><img src="assets/logos/iccad2026.png" alt="">ICCAD 2026</span></span>
         </div>
         <div class="oss-org">IEEE CEDA DATC · 2026</div>
-        <div class="oss-desc">Public commercial benchmarking collateral for the Siemens EDA Aprisa Crescent RTL-to-GDS flow, covering 9 open designs on the ASAP7 and NanGate45 PDKs (18 testcases) with RTL, timing constraints, floorplans, ready-to-run scripts, and routed Aprisa and ORFS results for comparison. Includes evaluation scripts for parasitic extraction with Cadence Quantus or Synopsys StarRC and static timing analysis with Synopsys PrimeTime or Cadence Tempus. Includes one-command ORFS replay scripts for all 18 testcases.<a class="pub-link" href="https://github.com/ieee-ceda-datc/Commercial-Benchmarking-SiemensEDA/commit/3321b219c6f3a840e6dcf408c9333570ec7f376c" target="_blank">[update]</a></div>
+        <ul class="oss-sublist">
+          <li>Released Siemens Aprisa benchmarks for 9 designs on ASAP7 and NanGate45.</li>
+          <li>Added ORFS replay scripts for all 18 testcases.<a class="pub-link" href="https://github.com/ieee-ceda-datc/Commercial-Benchmarking-SiemensEDA/commit/3321b219c6f3a840e6dcf408c9333570ec7f376c" target="_blank">[update]</a></li>
+        </ul>
       </div>
       <div class="oss-item" data-year="2026">
         <div class="oss-row">
@@ -1186,7 +1189,7 @@
           <span class="oss-badge">MLCAD 2026</span>
         </div>
         <div class="oss-org">ABKGroup · UC San Diego · 2026</div>
-        <div class="oss-desc">Open-source code and end-to-end flow for design-specific candidate-cell selection, including training-data generation and GATv2-based cell-usage prediction.</div>
+        <div class="oss-desc">Design-specific standard-cell selection with a graph attention network.</div>
       </div>
       <div class="oss-item" data-year="2026">
         <div class="oss-row">
@@ -1194,34 +1197,33 @@
           <span class="oss-badges"><span class="oss-badge"><img src="assets/logos/arxiv.png" alt="">arXiv 2026</span><span class="oss-badge"><img src="assets/logos/iccad2026.png" alt="">ICCAD 2026</span></span>
         </div>
         <div class="oss-org">ABKGroup · UC San Diego · 2026</div>
-        <div class="oss-desc">Autonomous, repository-grounded coding system that documents, plans, and patches OpenROAD with an LLM agent — achieving up to 5.9% wirelength, 10.0% clock period, and 19.4% power improvements with no human in the loop.</div>
+        <div class="oss-desc">LLM coding agent that improves OpenROAD QoR.</div>
       </div>
       <div class="oss-item" data-year="2026">
         <div class="oss-row">
           <span class="oss-name"><svg class="oss-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>Cadence-Abstract-Flow</span>
         </div>
         <div class="oss-org">ABKGroup · UC San Diego · 2026</div>
-        <div class="oss-desc">Scripted standard-cell GDS-to-LEF abstraction flow built on Cadence Virtuoso Abstract Generator, with worked examples for five academic PDKs (NanGate45, ASAP7, IHP SG13G2, SO3, GT2N).</div>
+        <div class="oss-desc">GDS-to-LEF flow using Cadence Abstract Generator, for five academic PDKs.</div>
       </div>
       <div class="oss-item" data-year="2026">
         <div class="oss-row">
           <span class="oss-name"><svg class="oss-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>GDS-to-LEF<a class="pub-link" href="https://github.com/ABKGroup/GDS-to-LEF" target="_blank">[github]</a></span>
         </div>
         <div class="oss-org">ABKGroup · UC San Diego · 2026</div>
-        <div class="oss-desc">KLayout-based standard-cell GDS-to-LEF converter, shipped with ready-to-use configurations for five academic PDKs (NanGate45, ASAP7, IHP SG13G2, SO3, GT2N).</div>
+        <div class="oss-desc">KLayout-based GDS-to-LEF converter for five academic PDKs.</div>
       </div>
       <div class="oss-item" data-year="2026">
         <div class="oss-row">
           <span class="oss-name"><svg class="oss-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>ASAP7 PDK Contributions</span>
         </div>
         <div class="oss-org">The OpenROAD Project (DARPA-funded) · asap7sc7p5t_28, OpenROAD-flow-scripts · 2026</div>
-        <div class="oss-desc">Standard-cell, Liberty, and technology LEF corrections contributed to the ASAP7 7nm open-source PDK.</div>
         <ul class="oss-sublist">
-          <li>Added 64 standard cells in each of the RVT, LVT, SLVT, and SRAM variants (256 total) and aligned their pin names with existing ASAP7 cells.<a class="pub-link" href="https://github.com/The-OpenROAD-Project/asap7sc7p5t_28/pull/13" target="_blank">[PR #13]</a><a class="pub-link" href="https://github.com/The-OpenROAD-Project/asap7sc7p5t_28/pull/14" target="_blank">[PR #14]</a><span class="oss-submeta">asap7sc7p5t_28 · merged</span></li>
-          <li>Added a corrected 1x technology LEF that brings the M1, M2, and M3 rules in line with the ASAP7 Design Rule Manual.<a class="pub-link" href="https://github.com/The-OpenROAD-Project/asap7sc7p5t_28/pull/9" target="_blank">[PR #9]</a><a class="pub-link" href="https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts/pull/4532" target="_blank">[ORFS PR #4532]</a><span class="oss-submeta">both merged</span></li>
-          <li>Added the tri-state buffer TBUFx1_ASAP7_75t to the RVT, LVT, SLVT, and SRAM variants, supplying GDS, CDL, LEF, Verilog, NLDM and CCS Liberty, and datasheets.<a class="pub-link" href="https://github.com/The-OpenROAD-Project/asap7sc7p5t_28/pull/8" target="_blank">[PR #8]</a><span class="oss-submeta">asap7sc7p5t_28 · merged</span></li>
-          <li>Re-extracted the NLDM, CCS, and CCSN Liberty files for SIMPLE_RVT_FF under corrected operating conditions (0.77 V, 0 °C), replacing corner-mismatched characterization data.<a class="pub-link" href="https://github.com/The-OpenROAD-Project/asap7sc7p5t_28/pull/4" target="_blank">[PR #4]</a><span class="oss-submeta">asap7sc7p5t_28 · merged</span></li>
-          <li>Regenerated the multi-bit flip-flop (MBFF) Liberty libraries across 30 files, re-characterizing them from the DFFHQN single-bit baseline so that leakage and power values match their intended corner and VT context.<a class="pub-link" href="https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts/pull/3888" target="_blank">[PR #3888]</a><span class="oss-submeta">OpenROAD-flow-scripts · merged</span></li>
+          <li>Added 64 standard cells in RVT, LVT, SLVT, and SRAM (256 total).<a class="pub-link" href="https://github.com/The-OpenROAD-Project/asap7sc7p5t_28/pull/13" target="_blank">[PR #13]</a><a class="pub-link" href="https://github.com/The-OpenROAD-Project/asap7sc7p5t_28/pull/14" target="_blank">[PR #14]</a><span class="oss-submeta">asap7sc7p5t_28 · merged</span></li>
+          <li>Corrected the M1–M3 rules in the 1x technology LEF.<a class="pub-link" href="https://github.com/The-OpenROAD-Project/asap7sc7p5t_28/pull/9" target="_blank">[PR #9]</a><a class="pub-link" href="https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts/pull/4532" target="_blank">[ORFS PR #4532]</a><span class="oss-submeta">both merged</span></li>
+          <li>Added a tri-state buffer cell.<a class="pub-link" href="https://github.com/The-OpenROAD-Project/asap7sc7p5t_28/pull/8" target="_blank">[PR #8]</a><span class="oss-submeta">asap7sc7p5t_28 · merged</span></li>
+          <li>Corrected the SIMPLE_RVT_FF Liberty files.<a class="pub-link" href="https://github.com/The-OpenROAD-Project/asap7sc7p5t_28/pull/4" target="_blank">[PR #4]</a><span class="oss-submeta">asap7sc7p5t_28 · merged</span></li>
+          <li>Corrected the multi-bit flip-flop Liberty files.<a class="pub-link" href="https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts/pull/3888" target="_blank">[PR #3888]</a><span class="oss-submeta">OpenROAD-flow-scripts · merged</span></li>
         </ul>
       </div>
       <div class="oss-item" data-year="2026">
@@ -1230,8 +1232,8 @@
         </div>
         <div class="oss-org">shypark98/ArtNet · 2026</div>
         <ul class="oss-sublist">
-          <li>Fixed netlist generation, repeated runs in one session, and memory cleanup.<a class="pub-link" href="https://github.com/shypark98/ArtNet/pull/4" target="_blank">[PR #4]</a><span class="oss-submeta">ArtNet · under review</span></li>
-          <li>Fixed the loop check during flip-flop removal to prevent combinational loops when ArtNet adjusts netlist depth.<a class="pub-link" href="https://github.com/shypark98/ArtNet/pull/2" target="_blank">[PR #2]</a><span class="oss-submeta">ArtNet · merged</span></li>
+          <li>Fixed netlist generation, repeated runs, and memory cleanup.<a class="pub-link" href="https://github.com/shypark98/ArtNet/pull/4" target="_blank">[PR #4]</a><span class="oss-submeta">ArtNet · under review</span></li>
+          <li>Fixed the loop check in flip-flop removal.<a class="pub-link" href="https://github.com/shypark98/ArtNet/pull/2" target="_blank">[PR #2]</a><span class="oss-submeta">ArtNet · merged</span></li>
         </ul>
       </div>
       <div class="oss-item" data-year="2025">
@@ -1240,14 +1242,17 @@
           <span class="oss-badge">ASP-DAC 2026</span>
         </div>
         <div class="oss-org">ABKGroup · UC San Diego · 2025</div>
-        <div class="oss-desc">Open-source SMT-based standard cell router published at ASP-DAC 2026, nominated for Best Paper Award. Added support for the IHP SG13G2 process design kit (PDK).</div>
+        <ul class="oss-sublist">
+          <li>Released an SMT-based standard-cell router.</li>
+          <li>Added IHP SG13G2 support.<a class="pub-link" href="https://github.com/ABKGroup/Au-MEDAL/pull/2" target="_blank">[PR #2]</a><a class="pub-link" href="https://github.com/ABKGroup/Au-MEDAL/pull/3" target="_blank">[PR #3]</a><a class="pub-link" href="https://github.com/ABKGroup/Au-MEDAL/pull/4" target="_blank">[PR #4]</a><span class="oss-submeta">merged</span></li>
+        </ul>
       </div>
       <div class="oss-item" data-year="2025">
         <div class="oss-row">
           <span class="oss-name"><svg class="oss-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>ASAP7-Synopsys-Enablement<a class="pub-link" href="https://github.com/ABKGroup/ASAP7-Synopsys-Enablement" target="_blank">[github]</a></span>
         </div>
         <div class="oss-org">ABKGroup · UC San Diego · 2025</div>
-        <div class="oss-desc">First-ever Synopsys-based post-route extraction and timing analysis for the ASAP7 7nm open-source PDK, including calibrated TLU+ and NXTGRD files.</div>
+        <div class="oss-desc">Synopsys post-route extraction and timing analysis setup for ASAP7.</div>
       </div>
       <div class="oss-item" data-year="2025">
         <div class="oss-row">
@@ -1255,7 +1260,10 @@
           <span class="oss-badge">ICCAD 2025</span>
         </div>
         <div class="oss-org">UC San Diego · 2025</div>
-        <div class="oss-desc">Open-source framework for simultaneous optimization of standard cell layout topology, placement, and routing, published at ICCAD 2025. Added a GT2N generation flow and five standard-cell libraries comprising 384 cells.</div>
+        <ul class="oss-sublist">
+          <li>Released a standard-cell generator that optimizes topology, placement, and routing together.</li>
+          <li>Added five GT2N standard-cell libraries (384 cells).<a class="pub-link" href="https://github.com/ckchengucsd/SO3-Cell/pull/2" target="_blank">[PR #2]</a><span class="oss-submeta">merged</span></li>
+        </ul>
       </div>
       <div class="oss-item" data-year="2025">
         <div class="oss-row">
@@ -1263,7 +1271,7 @@
           <span class="oss-badge">★ 30+</span>
         </div>
         <div class="oss-org">ABKGroup · UC San Diego · 2025</div>
-        <div class="oss-desc">Synopsys EDA tool enablement for the NanGate45 open-source PDK, enabling post-route parasitic extraction and timing-driven place-and-route — capabilities previously unavailable to the research community.</div>
+        <div class="oss-desc">Synopsys extraction and place-and-route setup for NanGate45.</div>
       </div>
     </div>
   </div>
